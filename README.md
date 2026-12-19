@@ -28,5 +28,3 @@ Crie `.streamlit/secrets.toml` com:
 GEMINI_API_KEY = "SUA_CHAVE"
 ```
 
-## Observação
-A disponibilidade e as quotas gratuitas do Gemini e do Streamlit podem mudar. Verifique os termos atuais antes da demonstração. Prompt engineering não garante ausência absoluta de alucinações.
