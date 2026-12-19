@@ -55,7 +55,10 @@ if question:
                 answer = (response.text or "").strip()
                 if not answer:
                     answer = "Não foi possível obter uma resposta do modelo. Tente novamente."
-            except Exception as exc:
-                answer = f"Falha na consulta ao serviço: {type(exc).__name__}. Verifique a configuração e tente novamente."
+            except Exception as e:
+                st.error("Falha na consulta ao Gemini.")
+                st.write("Tipo do erro:", type(e).__name__)
+                st.code(str(e))
+    
             st.markdown(answer)
     st.session_state.messages.append({"role": "assistant", "content": answer})
