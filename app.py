@@ -5,7 +5,7 @@ from google.genai import types
 
 BASE_DIR = Path(__file__).resolve().parent
 SYSTEM_PROMPT = (BASE_DIR / "system_prompt.txt").read_text(encoding="utf-8")
-MODEL = "gemini-2.5-flash-lite"
+MODEL = "gemini-3.5-flash-lite"
 
 st.set_page_config(
     page_title="Assistente Grounded — Microrrede",
